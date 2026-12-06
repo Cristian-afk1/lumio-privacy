@@ -3,148 +3,117 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Política de Privacidad — Lumio</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<title>Política de privacidad · Lumio</title>
+<meta name="description" content="Qué datos guarda Lumio, dónde y cómo borrarlos.">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   :root {
+    color-scheme: light;
     --gold: #F0A500;
-    --dark: #0f0f0f;
-    --text: #1a1a1a;
+    --gold-text: #8A5E00;
+    --dark: #0D0D0D;
+    --text: #1A1A1A;
+    --body: #333;
     --muted: #666;
-    --border: #e8e8e8;
-    --bg: #fafaf8;
+    --border: #E3E1DA;
+    --bg: #F5F4F0;
+    --card: #FFFFFF;
   }
   body {
-    font-family: 'DM Sans', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
-    line-height: 1.7;
+    line-height: 1.65;
     font-size: 16px;
   }
-  header {
-    background: var(--dark);
-    padding: 32px 24px;
-    text-align: center;
-  }
-  .logo {
-    font-family: 'DM Serif Display', serif;
-    font-size: 2rem;
-    color: var(--gold);
-    letter-spacing: -0.5px;
-  }
-  .logo span { color: #fff; font-size: 0.85rem; display: block; font-family: 'DM Sans', sans-serif; font-weight: 300; margin-top: 4px; letter-spacing: 2px; text-transform: uppercase; }
-  main {
-    max-width: 720px;
-    margin: 60px auto;
-    padding: 0 24px 80px;
-  }
-  h1 {
-    font-family: 'DM Serif Display', serif;
-    font-size: 2.2rem;
-    color: var(--dark);
-    margin-bottom: 8px;
-  }
-  .updated {
-    color: var(--muted);
-    font-size: 0.875rem;
-    margin-bottom: 48px;
-    padding-bottom: 24px;
-    border-bottom: 1px solid var(--border);
-  }
-  h2 {
-    font-family: 'DM Serif Display', serif;
-    font-size: 1.3rem;
-    color: var(--dark);
-    margin: 40px 0 12px;
-  }
-  p { margin-bottom: 16px; color: #333; }
-  ul { margin: 12px 0 16px 20px; }
-  li { margin-bottom: 8px; color: #333; }
-  a { color: var(--gold); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .highlight {
-    background: #fff8e6;
-    border-left: 3px solid var(--gold);
-    padding: 16px 20px;
-    margin: 24px 0;
-    border-radius: 0 6px 6px 0;
-    font-size: 0.95rem;
-  }
-  footer {
-    text-align: center;
-    padding: 32px;
-    color: var(--muted);
-    font-size: 0.85rem;
-    border-top: 1px solid var(--border);
-  }
+  header { background: var(--dark); padding: 28px 16px; text-align: center; }
+  .logo { font-size: 1.9rem; font-weight: 700; color: var(--gold); letter-spacing: -0.5px; text-decoration: none; }
+  .logo span { display: block; color: #fff; font-size: 0.75rem; font-weight: 400; letter-spacing: 2px; text-transform: uppercase; margin-top: 2px; }
+  main { max-width: 720px; margin: 44px auto; padding: 0 16px 56px; }
+  h1 { font-size: 2rem; line-height: 1.2; color: var(--dark); margin-bottom: 6px; }
+  .updated { color: var(--muted); font-size: 0.875rem; margin-bottom: 32px; padding-bottom: 20px; border-bottom: 1px solid var(--border); }
+  h2 { font-size: 1.2rem; color: var(--dark); margin: 36px 0 10px; }
+  p { margin-bottom: 14px; color: var(--body); }
+  ul, ol { margin: 8px 0 16px 22px; }
+  li { margin-bottom: 8px; color: var(--body); }
+  a { color: var(--gold-text); }
+  .highlight { background: var(--card); border-left: 3px solid var(--gold); padding: 16px 20px; margin: 0 0 8px; border-radius: 0 8px 8px 0; }
+  .highlight p:last-child { margin-bottom: 0; }
+  .lang { display: inline-block; margin-top: 10px; color: #CFCFCF; font-size: 0.85rem; }
+  footer { text-align: center; padding: 28px 16px; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); }
+  footer nav { margin-bottom: 8px; }
+  footer nav a { margin: 0 8px; white-space: nowrap; }
 </style>
 </head>
 <body>
 
 <header>
-  <div class="logo">Lumio <span>Finanzas Personales</span></div>
+  <a class="logo" href="./">Lumio <span>Finanzas personales</span></a>
+  <br><a class="lang" href="en/" lang="en">English</a>
 </header>
 
 <main>
-  <h1>Política de Privacidad</h1>
-  <p class="updated">Última actualización: 22 de mayo de 2026</p>
+  <h1>Política de privacidad</h1>
+  <p class="updated">Última actualización: 6 de diciembre de 2026</p>
 
   <div class="highlight">
-    Lumio es una app de seguimiento de patrimonio personal. No movemos tu dinero, no accedemos a tus cuentas bancarias ni financieras. Solo almacenamos los datos que vos ingresás manualmente.
+    <p>Lumio es una app para anotar tu patrimonio y tus gastos. No se conecta a tus bancos ni mueve plata: sólo guarda lo que vos cargás. Sin cuenta, todo queda en tu teléfono. No hay anuncios, no medimos lo que hacés en la app y no vendemos tus datos.</p>
   </div>
 
-  <h2>1. Información que recopilamos</h2>
-  <p>Lumio recopila únicamente la información que el usuario ingresa voluntariamente:</p>
+  <h2>1. Sin cuenta: todo queda en tu teléfono</h2>
+  <p>Podés usar Lumio sin crear una cuenta. Lo que cargás (tu nombre, tus cuentas, valores, movimientos, categorías y cotizaciones) se guarda sólo en tu dispositivo y no nos llega nada. Si desinstalás la app, se borra.</p>
+  <p>Si tenés prendida la copia de seguridad del teléfono (de Google o de iCloud), el sistema puede incluir esos datos en tu copia. Esa copia es tuya y nosotros no la vemos.</p>
+
+  <h2>2. Con cuenta: qué se guarda en la nube</h2>
+  <p>La cuenta es opcional y sirve para tener tus datos en más de un dispositivo. Se crea con correo y contraseña. Si la creás, se guarda en nuestro servidor:</p>
   <ul>
-    <li>Dirección de correo electrónico (para registro e inicio de sesión)</li>
-    <li>Datos de patrimonio ingresados manualmente (categorías, registros de valores, fechas)</li>
+    <li>Tu correo y tu contraseña. La contraseña se guarda cifrada: nadie puede leerla.</li>
+    <li>Tu nombre, la moneda en que ves los totales y el tipo de dólar que elegiste para los pesos.</li>
+    <li>Tus datos financieros: cuentas, valores cargados, movimientos (gastos, ingresos y pases entre cuentas), categorías y cotizaciones.</li>
+    <li>La fecha de cada cambio, para que tus dispositivos queden al día.</li>
   </ul>
-  <p>No recopilamos información de ubicación, contactos, cámara, micrófono ni ningún otro dato del dispositivo.</p>
+  <p>Las demás preferencias, como la apariencia, quedan en cada dispositivo y no se suben.</p>
 
-  <h2>2. Cómo usamos tu información</h2>
-  <p>La información recopilada se utiliza exclusivamente para:</p>
+  <h2>3. Dónde se guarda y quién lo ve</h2>
+  <p>El servidor es de <strong>Supabase</strong> (supabase.com), un servicio de base de datos que trabaja como proveedor nuestro: guarda los datos para Lumio. Está en São Paulo, Brasil.</p>
+  <p>La conexión entre la app y el servidor va cifrada (HTTPS). Cada dato tiene dueño: sólo vos, con tu sesión iniciada, podés verlo o cambiarlo. Como en cualquier conexión por internet, el servidor registra datos técnicos de acceso, como la dirección IP y la fecha de ingreso, que se usan para la seguridad del servicio.</p>
+
+  <h2>4. Qué no hacemos</h2>
   <ul>
-    <li>Permitir el acceso a tu cuenta personal en la app</li>
-    <li>Mostrar y calcular el seguimiento de tu patrimonio</li>
-    <li>Permitirte exportar tus propios datos</li>
+    <li>No hay anuncios, ni herramientas de analítica o de seguimiento, ni reportes automáticos de errores.</li>
+    <li>No vendemos, alquilamos ni compartimos tus datos con terceros.</li>
+    <li>No pedimos acceso a tu ubicación, contactos, fotos, cámara ni micrófono.</li>
+    <li>No accedemos a tus bancos ni a tus cuentas reales.</li>
   </ul>
-  <p>No utilizamos tu información para publicidad, marketing ni la compartimos con terceros.</p>
 
-  <h2>3. Almacenamiento de datos</h2>
-  <p>Los datos se almacenan de forma segura en Supabase, una plataforma de base de datos en la nube con cifrado en tránsito (HTTPS) y en reposo. Solo vos podés acceder a tus datos a través de tu cuenta.</p>
-
-  <h2>4. Compartir información con terceros</h2>
-  <p>Lumio <strong>no vende, alquila ni comparte</strong> tu información personal con terceros. Los únicos servicios externos utilizados son:</p>
+  <h2>5. Otras conexiones de la app</h2>
   <ul>
-    <li><strong>Supabase</strong> — almacenamiento y autenticación de datos</li>
+    <li><strong>Cotizaciones.</strong> Para actualizarlas, la app consulta directo a DolarApi (dolarapi.com) para el peso argentino y a ExchangeRate-API (open.er-api.com) para el resto de las monedas. Sólo pide la cotización del día: no manda tus datos.</li>
+    <li><strong>Letra.</strong> La primera vez que se abre, la app baja la letra Inter de Google Fonts (Google). Ese pedido no lleva tus datos; como toda conexión, Google ve la dirección IP del teléfono.</li>
+    <li><strong>Comentarios.</strong> Si tocás «Enviar comentario», se abre tu app de correo con un mensaje para lumiofinanzas@gmail.com que trae la versión de Lumio y el sistema del teléfono. Lo que nos mandes lo usamos sólo para contestarte y mejorar la app.</li>
   </ul>
-
-  <h2>5. Seguridad</h2>
-  <p>Implementamos medidas de seguridad estándar de la industria para proteger tu información, incluyendo cifrado SSL/TLS para todas las comunicaciones entre la app y nuestros servidores.</p>
 
   <h2>6. Tus derechos</h2>
-  <p>Tenés derecho a:</p>
-  <ul>
-    <li>Acceder a todos tus datos desde la app</li>
-    <li>Exportar tus datos en formato Excel desde la sección Perfil</li>
-    <li>Solicitar la eliminación de tu cuenta y todos tus datos</li>
-  </ul>
-  <p>Para ejercer cualquiera de estos derechos, contactanos por email.</p>
+  <p>Podés ver, corregir y borrar tus datos desde la app cuando quieras. Para borrar la cuenta y todo lo que está en la nube: Perfil, «Cuenta y sincronización», «Borrar mi cuenta». El paso a paso está en <a href="delete-account.html">Borrar mi cuenta</a>.</p>
+  <p>También podés escribirnos para pedir acceso, corrección o borrado de tus datos.</p>
+  <p>La Agencia de Acceso a la Información Pública, órgano de control de la Ley 25.326 de Protección de Datos Personales, atiende las denuncias y reclamos de quienes vean afectados sus derechos sobre sus datos personales.</p>
 
-  <h2>7. Menores de edad</h2>
-  <p>Lumio no está dirigida a menores de 13 años. No recopilamos intencionalmente información de menores.</p>
+  <h2>7. Cuánto tiempo se guardan</h2>
+  <p>Mientras tengas la cuenta. Si la borrás, la cuenta y todo lo que estaba en la nube se borran en el momento. Los correos que nos mandes quedan en nuestra casilla; si querés que los borremos, pedilo.</p>
 
-  <h2>8. Cambios a esta política</h2>
-  <p>Podemos actualizar esta política de privacidad ocasionalmente. Te notificaremos de cambios significativos mediante un aviso en la app o por email.</p>
+  <h2>8. Menores</h2>
+  <p>Lumio es para mayores de 16 años. Si un menor creó una cuenta, escribinos y la borramos.</p>
 
-  <h2>9. Contacto</h2>
-  <p>Si tenés preguntas sobre esta política de privacidad, contactanos en:</p>
-  <p><a href="mailto:Lumiofinanzas@gmail.com">Lumiofinanzas@gmail.com</a></p>
+  <h2>9. Cambios</h2>
+  <p>Si cambia algo, actualizamos esta página y la fecha de arriba.</p>
+
+  <h2>10. Contacto</h2>
+  <p>Por cualquier consulta sobre tus datos: <a href="mailto:lumiofinanzas@gmail.com">lumiofinanzas@gmail.com</a></p>
 </main>
 
 <footer>
-  © 2026 Lumio — Finanzas Personales. Todos los derechos reservados.
+  <nav><a href="./">Privacidad</a> · <a href="terminos.html">Términos de uso</a> · <a href="delete-account.html">Borrar mi cuenta</a></nav>
+  © 2026 Lumio
 </footer>
 
 </body>
